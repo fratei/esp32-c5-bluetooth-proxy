@@ -1,0 +1,24 @@
+packages:
+  core: !include esp32-c5-bluetooth-proxy.yaml
+
+esphome:
+  project:
+    name: fratei.esp32-c5-bluetooth-proxy
+    version: dev
+
+improv_serial:
+
+http_request:
+
+# Updates only come from the published manifest over HTTPS. ESPHome's
+# network upload (platform: esphome) is left out because a public build
+# cannot carry the key that would protect it.
+ota:
+  - platform: http_request
+    id: ota_http_request
+
+update:
+  - platform: http_request
+    id: update_http_request
+    name: Firmware
+    source: https://fratei.github.io/esp32-c5-bluetooth-proxy/firmware/esp32-c5-bluetooth-proxy.manifest.json

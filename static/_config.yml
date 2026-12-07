@@ -1,4 +1,3 @@
-# CHANGEME: Set these variable to your liking
-title: ESPHome Project Template
-description: Powered by ESPHome and ESP Web Tools
+title: ESP32-C5 Bluetooth Proxy
+description: ESPHome Bluetooth proxy firmware for ESP32-C5 boards
 theme: jekyll-theme-slate
